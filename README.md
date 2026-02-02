@@ -20,7 +20,7 @@ E-commerce completo de sorvetes com funcionalidades modernas, desenvolvido como 
 - 🎨 **Interface Moderna** - Componentes customizados e animações
 - 📧 **Formulário de Contato** - Integração com EmailJS
 - ⚡ **Performance** - SSG, otimização de imagens e lazy loading
-- 🧪 **Testes Completos** - 95%+ de cobertura com Jest e Testing Library
+- 🧪 **Testes Completos** - Cobertura com Jest e Testing Library
 - 🚀 **CI/CD** - GitHub Actions e deploy automático na Vercel
 
 ## 🛠️ Tecnologias
