@@ -6,7 +6,7 @@
 
 > E-commerce moderno de sorvetes artesanais desenvolvido com Next.js 14, TypeScript e Material-UI
 
-## 🚀 [Ver Demo ao Vivo](https://localiza-fakestore.vercel.app)
+## 🚀 [Ver Demo](https://localiza-fakestore.vercel.app)
 
 ## 📋 Sobre o Projeto
 
@@ -32,7 +32,7 @@ E-commerce completo de sorvetes com funcionalidades modernas, desenvolvido como 
 - **Qualidade:** ESLint, Prettier, Husky
 - **Deploy:** Vercel, GitHub Actions
 
-## 🏃♂️ Como Executar
+## 🏃 Como Executar
 
 ```bash
 # Clone o repositório
@@ -53,6 +53,7 @@ Acesse [http://localhost:3000](http://localhost:3000)
 ## 🧪 Executar Testes e Gerar Relatórios
 
 ### Testes Básicos
+
 ```bash
 # Executar todos os testes
 npm test
@@ -62,12 +63,14 @@ npm run test:watch
 ```
 
 ### 📊 Gerar Relatório de Cobertura Completo
+
 ```bash
 # Gerar relatório de cobertura HTML
 npm run test:coverage
 ```
 
 **📁 Onde encontrar o relatório:**
+
 ```
 Projeto/
 ├── coverage/
@@ -79,6 +82,7 @@ Projeto/
 ```
 
 **🔍 Como visualizar:**
+
 1. Execute `npm run test:coverage`
 2. Abra o arquivo `coverage/lcov-report/index.html` no seu navegador
 3. Navegue pelos arquivos para ver cobertura linha por linha
@@ -124,9 +128,10 @@ src/
 - **Vercel:** Deploy automático na main branch
 - **Codecov:** Relatórios de cobertura de testes
 
-## 👨💻 Desenvolvedor
+## 💻 Desenvolvedor
 
 **Jonatas Antunes de Souza**
+
 - LinkedIn: [jonatasantunes](https://www.linkedin.com/in/jonatasantunes)
 - GitHub: [jonatasantuness](https://github.com/jonatasantuness)
 - Email: jotuness@gmail.com
