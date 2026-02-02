@@ -1,0 +1,1 @@
+export { CarouselSkeleton } from './CarouselSkeleton';

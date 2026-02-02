@@ -1,0 +1,1 @@
+node_modules\n.next\nbuild\ndist\n*.min.js\n*.min.css\npackage-lock.json\nyarn.lock\npnpm-lock.yaml
